@@ -1,10 +1,15 @@
 {
-  "cap_nhat_luc": "09/12/2026 11:36:09",
-  "tong_so": 1,
+  "cap_nhat_luc": "09/12/2026 14:02:51",
+  "tong_so": 2,
   "users": [
     {
       "username": "dlthaithuy",
       "ho_ten": "Thu Ngân Thái Thụy",
+      "pass_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92"
+    },
+    {
+      "username": "test",
+      "ho_ten": "test",
       "pass_hash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92"
     }
   ]
